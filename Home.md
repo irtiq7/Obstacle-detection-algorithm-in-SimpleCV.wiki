@@ -101,7 +101,8 @@ As seen from the schematic diagram, the Raspberry Pi was connected to L293D H-br
 
 
 ![](http://65.media.tumblr.com/83befaa0660f9c05bf323e98a850581b/tumblr_inline_nlhkb1BkIw1r05n4r_500.jpg)
-Conclusion and Future work:
+
+**Conclusion and Future work:**
 
 The final system design did not require any traditional sensor based technology such as Infrared, Ultrasonic sensor etc. for detecting obstacle but by means of an USB webcam the system simply required the shape and size to be entered in to the programming environment of Raspberry Pi which would eventually allow the autonomous robot to detect and avoid colliding with any kind of obstacles as long as the geometric markers are placed and visible to the robot. It was also found that a robot with vision based capability is an economically option than sensor based robots. This is due to a fact that webcam on a robot is a kind of multipurpose sensor that can be used in various situation to perform multitude of task.
 
